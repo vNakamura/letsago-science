@@ -55,23 +55,14 @@
 	"Aidyn_Chronicles:_The_First_Mage": {
 		"titles": [
 			"Aidyn Chronicles - The First Mage (Europe).png",
-			"Aidyn Chronicles - The First Mage (USA) (Beta) (2000-02-10).png",
-			"Aidyn Chronicles - The First Mage (USA) (Beta) (2000-05-09).png",
-			"Aidyn Chronicles - The First Mage (USA) (Rev 1).png",
 			"Aidyn Chronicles - The First Mage (USA).png"
 		],
 		"boxarts": [
 			"Aidyn Chronicles - The First Mage (Europe).png",
-			"Aidyn Chronicles - The First Mage (USA) (Beta) (2000-02-10).png",
-			"Aidyn Chronicles - The First Mage (USA) (Beta) (2000-05-09).png",
-			"Aidyn Chronicles - The First Mage (USA) (Rev 1).png",
 			"Aidyn Chronicles - The First Mage (USA).png"
 		],
 		"snaps": [
 			"Aidyn Chronicles - The First Mage (Europe).png",
-			"Aidyn Chronicles - The First Mage (USA) (Beta) (2000-02-10).png",
-			"Aidyn Chronicles - The First Mage (USA) (Beta) (2000-05-09).png",
-			"Aidyn Chronicles - The First Mage (USA) (Rev 1).png",
 			"Aidyn Chronicles - The First Mage (USA).png"
 		]
 	},
@@ -251,7 +242,6 @@
 		],
 		"boxarts": [
 			"Banjo-Kazooie (Europe) (En,Fr,De).png",
-			"Banjo-Kazooie (USA) (Rev 1).png",
 			"Banjo-Kazooie (USA).png"
 		],
 		"snaps": [
@@ -407,8 +397,6 @@
 			"Blues Brothers 2000 (USA).png"
 		],
 		"boxarts": [
-			"Blues Brothers 2000 (Europe) (En,Fr,De,Es,It,Nl) (Beta) (2000-01-15) (#20).png",
-			"Blues Brothers 2000 (Europe) (En,Fr,De,Es,It,Nl) (Beta) (2000-01-15) (#53).png",
 			"Blues Brothers 2000 (Europe) (En,Fr,De,Es,It,Nl).png",
 			"Blues Brothers 2000 (USA).png"
 		],
@@ -578,8 +566,6 @@
 		],
 		"boxarts": [
 			"Castlevania (Europe) (En,Fr,De).png",
-			"Castlevania (USA) (Rev 1).png",
-			"Castlevania (USA) (Rev 2).png",
 			"Castlevania (USA).png"
 		],
 		"snaps": [
@@ -614,7 +600,6 @@
 		"boxarts": [
 			"Chameleon Twist (Europe).png",
 			"Chameleon Twist (Japan).png",
-			"Chameleon Twist (USA) (Rev 1).png",
 			"Chameleon Twist (USA).png"
 		],
 		"snaps": [
@@ -734,8 +719,6 @@
 		],
 		"boxarts": [
 			"Conker's Bad Fur Day (Europe).png",
-			"Conker's Bad Fur Day (USA) (Beta) (2000-10-25).png",
-			"Conker's Bad Fur Day (USA) (Beta) (ECTS 2000) (2000-08-26).png",
 			"Conker's Bad Fur Day (USA).png"
 		],
 		"snaps": [
@@ -766,9 +749,6 @@
 		],
 		"boxarts": [
 			"Cruis'n USA (Europe).png",
-			"Cruis'n USA (USA) (Rev 1).png",
-			"Cruis'n USA (USA) (Rev 2).png",
-			"Cruis'n USA (USA) (Wii Virtual Console).png",
 			"Cruis'n USA (USA).png"
 		],
 		"snaps": [
@@ -785,7 +765,6 @@
 			"Cruis'n World (USA).png"
 		],
 		"boxarts": [
-			"Cruis'n World (Europe) (Rev 1).png",
 			"Cruis'n World (Europe).png",
 			"Cruis'n World (USA).png"
 		],
@@ -816,7 +795,6 @@
 		],
 		"boxarts": [
 			"Daffy Duck Starring as Duck Dodgers (Europe) (En,Fr,De,Es,It,Nl).png",
-			"Duck Dodgers Starring Daffy Duck (USA) (En,Fr,Es) (Beta) (2000-03-07).png",
 			"Duck Dodgers Starring Daffy Duck (USA) (En,Fr,Es).png"
 		],
 		"snaps": [
@@ -879,10 +857,8 @@
 			"Diddy Kong Racing (USA) (En,Fr).png"
 		],
 		"boxarts": [
-			"Diddy Kong Racing (Europe) (En,Fr,De) (Rev 1).png",
 			"Diddy Kong Racing (Europe) (En,Fr,De).png",
 			"Diddy Kong Racing (Japan).png",
-			"Diddy Kong Racing (USA) (En,Fr) (Rev 1).png",
 			"Diddy Kong Racing (USA) (En,Fr).png"
 		],
 		"snaps": [
@@ -918,7 +894,6 @@
 		"boxarts": [
 			"Donkey Kong 64 (Europe) (En,Fr,De,Es).png",
 			"Donkey Kong 64 (Japan).png",
-			"Donkey Kong 64 (USA) (Demo) (Kiosk).png",
 			"Donkey Kong 64 (USA).png"
 		],
 		"snaps": [
@@ -938,7 +913,6 @@
 		"boxarts": [
 			"Doom 64 (Europe).png",
 			"Doom 64 (Japan).png",
-			"Doom 64 (USA) (Rev 1).png",
 			"Doom 64 (USA).png"
 		],
 		"snaps": [
@@ -1001,7 +975,6 @@
 			"Duke Nukem 64 (USA).png"
 		],
 		"boxarts": [
-			"Duke Nukem 64 (Europe) (Beta).png",
 			"Duke Nukem 64 (Europe).png",
 			"Duke Nukem 64 (France).png",
 			"Duke Nukem 64 (USA).png"
@@ -1021,7 +994,6 @@
 		],
 		"boxarts": [
 			"ECW Hardcore Revolution (Europe).png",
-			"ECW Hardcore Revolution (Germany).png",
 			"ECW Hardcore Revolution (USA) (Beta).png",
 			"ECW Hardcore Revolution (USA).png"
 		],
@@ -1055,8 +1027,6 @@
 		"boxarts": [
 			"Excitebike 64 (Europe).png",
 			"Excitebike 64 (Japan).png",
-			"Excitebike 64 (USA) (Demo) (Kiosk).png",
-			"Excitebike 64 (USA) (Rev 1).png",
 			"Excitebike 64 (USA).png"
 		],
 		"snaps": [
@@ -1105,7 +1075,6 @@
 			"F-1 World Grand Prix (USA).png"
 		],
 		"boxarts": [
-			"F-1 World Grand Prix (Europe) (Beta).png",
 			"F-1 World Grand Prix (Europe).png",
 			"F-1 World Grand Prix (France).png",
 			"F-1 World Grand Prix (Germany).png",
@@ -1130,7 +1099,6 @@
 		"boxarts": [
 			"F-Zero X (Europe).png",
 			"F-Zero X (Japan).png",
-			"F-Zero X (USA) (Beta) (The Legend of Zelda Ocarina of Time Overdump).png",
 			"F-Zero X (USA).png"
 		],
 		"snaps": [
@@ -1292,7 +1260,6 @@
 		],
 		"boxarts": [
 			"GT 64 - Championship Edition (Europe) (En,Fr,De).png",
-			"GT 64 - Championship Edition (USA) (Beta) (1998-05-25).png",
 			"GT 64 - Championship Edition (USA).png"
 		],
 		"snaps": [
@@ -1373,7 +1340,6 @@
 		],
 		"boxarts": [
 			"Glover (Europe) (En,Fr,De).png",
-			"Glover (USA) (Proto) (1998-09-04).png",
 			"Glover (USA).png"
 		],
 		"snaps": [
@@ -1444,8 +1410,7 @@
 		],
 		"boxarts": [
 			"Hercules - The Legendary Journeys (Europe) (En,Fr,De,Es,It,Nl).png",
-			"Hercules - The Legendary Journeys (USA).png",
-			"Hercules - The Legendary Journeys (Unknown) (Beta).png"
+			"Hercules - The Legendary Journeys (USA).png"
 		],
 		"snaps": [
 			"Hercules - The Legendary Journeys (Europe) (En,Fr,De,Es,It,Nl).png",
@@ -1630,7 +1595,6 @@
 		"boxarts": [
 			"International Superstar Soccer 2000 (Europe) (En,De).png",
 			"International Superstar Soccer 2000 (Europe) (Fr,It).png",
-			"International Superstar Soccer 2000 (USA) (En,Es) (Rev 1).png",
 			"International Superstar Soccer 2000 (USA) (En,Es).png"
 		],
 		"snaps": [
@@ -1687,7 +1651,6 @@
 		],
 		"boxarts": [
 			"Jet Force Gemini (Europe) (En,Fr,De,Es).png",
-			"Jet Force Gemini (USA) (Demo) (Kiosk).png",
 			"Jet Force Gemini (USA).png",
 			"Star Twins (Japan).png"
 		],
@@ -1729,8 +1692,6 @@
 		],
 		"boxarts": [
 			"Killer Instinct Gold (Europe).png",
-			"Killer Instinct Gold (USA) (Rev 1).png",
-			"Killer Instinct Gold (USA) (Rev 2).png",
 			"Killer Instinct Gold (USA).png"
 		],
 		"snaps": [
@@ -1842,13 +1803,8 @@
 			"Legend of Zelda, The - Majora's Mask (USA).png"
 		],
 		"boxarts": [
-			"Legend of Zelda, The - Majora's Mask (Europe) (En,Fr,De,Es) (Rev 1) (Debug).png",
-			"Legend of Zelda, The - Majora's Mask (Europe) (En,Fr,De,Es) (Rev 1) (Wii Virtual Console).png",
-			"Legend of Zelda, The - Majora's Mask (Europe) (En,Fr,De,Es) (Rev 1).png",
 			"Legend of Zelda, The - Majora's Mask (Europe) (En,Fr,De,Es).png",
-			"Legend of Zelda, The - Majora's Mask (Europe) (GameCube).png",
 			"Legend of Zelda, The - Majora's Mask (USA) (Demo) (Kiosk).png",
-			"Legend of Zelda, The - Majora's Mask (USA) (GameCube).png",
 			"Legend of Zelda, The - Majora's Mask (USA).png"
 		],
 		"snaps": [
@@ -1873,15 +1829,7 @@
 			"Legend of Zelda, The - Ocarina of Time (USA).png"
 		],
 		"boxarts": [
-			"Legend of Zelda, The - Ocarina of Time (Europe) (Beta) (2003-02-13) (GameCube).png",
-			"Legend of Zelda, The - Ocarina of Time (Europe) (Debug) (GameCube).png",
-			"Legend of Zelda, The - Ocarina of Time (Europe) (En,Fr,De) (Rev 1).png",
 			"Legend of Zelda, The - Ocarina of Time (Europe) (En,Fr,De).png",
-			"Legend of Zelda, The - Ocarina of Time (Europe) (GameCube).png",
-			"Legend of Zelda, The - Ocarina of Time (USA) (Beta).png",
-			"Legend of Zelda, The - Ocarina of Time (USA) (GameCube).png",
-			"Legend of Zelda, The - Ocarina of Time (USA) (Rev 1).png",
-			"Legend of Zelda, The - Ocarina of Time (USA) (Rev 2).png",
 			"Legend of Zelda, The - Ocarina of Time (USA).png"
 		],
 		"snaps": [
@@ -1924,9 +1872,7 @@
 		],
 		"boxarts": [
 			"Lylat Wars (Australia) (En,Fr,De).png",
-			"Star Fox 64 (Japan) (Rev 1) (Wii Virtual Console).png",
 			"Star Fox 64 (Japan).png",
-			"Star Fox 64 (USA) (Rev 1).png",
 			"Star Fox 64 (USA).png"
 		],
 		"snaps": [
@@ -1961,8 +1907,7 @@
 		"boxarts": [
 			"Mace - The Dark Age (Europe).png",
 			"Mace - The Dark Age (USA) (Beta).png",
-			"Mace - The Dark Age (USA).png",
-			"Mace - The Dark Age (Unknown) (Beta).png"
+			"Mace - The Dark Age (USA).png"
 		],
 		"snaps": [
 			"Mace - The Dark Age (Europe).png",
@@ -2024,7 +1969,6 @@
 		],
 		"boxarts": [
 			"Madden NFL 99 (Europe).png",
-			"Madden NFL 99 (USA) (Beta) (1998-08-05).png",
 			"Madden NFL 99 (USA) (Rev 1).png",
 			"Madden NFL 99 (USA).png"
 		],
@@ -2087,9 +2031,7 @@
 			"Mario Kart 64 (USA).png"
 		],
 		"boxarts": [
-			"Mario Kart 64 (Europe) (Rev 1).png",
 			"Mario Kart 64 (Europe).png",
-			"Mario Kart 64 (Japan) (Rev 1).png",
 			"Mario Kart 64 (Japan).png",
 			"Mario Kart 64 (USA).png"
 		],
@@ -2130,9 +2072,7 @@
 		"boxarts": [
 			"Mario Party 2 (Europe) (En,Fr,De,Es,It) (Wii Virtual Console).png",
 			"Mario Party 2 (Europe) (En,Fr,De,Es,It).png",
-			"Mario Party 2 (Japan) (Wii Virtual Console).png",
 			"Mario Party 2 (Japan).png",
-			"Mario Party 2 (USA) (Wii Virtual Console).png",
 			"Mario Party 2 (USA).png"
 		],
 		"snaps": [
@@ -2150,7 +2090,6 @@
 		"boxarts": [
 			"Mario Party 3 (Europe) (En,Fr,De,Es).png",
 			"Mario Party 3 (Japan).png",
-			"Mario Party 3 (USA) (Beta).png",
 			"Mario Party 3 (USA) (LodgeNet).png",
 			"Mario Party 3 (USA).png"
 		],
@@ -2168,9 +2107,7 @@
 			"Mario Tennis (USA).png"
 		],
 		"boxarts": [
-			"Mario Tennis (Europe) (Wii Virtual Console).png",
 			"Mario Tennis (Europe).png",
-			"Mario Tennis (USA) (Wii Virtual Console).png",
 			"Mario Tennis (USA).png"
 		],
 		"snaps": [
@@ -2184,7 +2121,6 @@
 			"Mega Man 64 (USA).png"
 		],
 		"boxarts": [
-			"Mega Man 64 (USA) (Beta).png",
 			"Mega Man 64 (USA).png"
 		],
 		"snaps": [
@@ -2278,7 +2214,6 @@
 		],
 		"boxarts": [
 			"Mischief Makers (Europe).png",
-			"Mischief Makers (USA) (Rev 1).png",
 			"Mischief Makers (USA).png"
 		],
 		"snaps": [
@@ -2302,7 +2237,6 @@
 			"Mission - Impossible (France).png",
 			"Mission - Impossible (Germany).png",
 			"Mission - Impossible (Italy).png",
-			"Mission - Impossible (Spain) (Rev 1).png",
 			"Mission - Impossible (Spain).png",
 			"Mission - Impossible (USA).png"
 		],
@@ -2388,9 +2322,6 @@
 		],
 		"boxarts": [
 			"Mortal Kombat Trilogy (Europe).png",
-			"Mortal Kombat Trilogy (USA) (Beta) (1996-05-13).png",
-			"Mortal Kombat Trilogy (USA) (Rev 1).png",
-			"Mortal Kombat Trilogy (USA) (Rev 2).png",
 			"Mortal Kombat Trilogy (USA).png"
 		],
 		"snaps": [
@@ -2615,7 +2546,6 @@
 			"NFL Blitz 2000 (USA).png"
 		],
 		"boxarts": [
-			"NFL Blitz 2000 (USA) (Rev 1).png",
 			"NFL Blitz 2000 (USA).png"
 		],
 		"snaps": [
@@ -2801,7 +2731,6 @@
 		],
 		"boxarts": [
 			"Nuclear Strike 64 (Europe) (En,Fr).png",
-			"Nuclear Strike 64 (Germany) (Beta) (1999-11-17).png",
 			"Nuclear Strike 64 (Germany).png",
 			"Nuclear Strike 64 (USA).png"
 		],
@@ -2836,9 +2765,7 @@
 		"boxarts": [
 			"Ogre Battle 64 - Person of Lordly Caliber (Japan) (Rev 1) (Wii Virtual Console).png",
 			"Ogre Battle 64 - Person of Lordly Caliber (Japan) (Rev 1).png",
-			"Ogre Battle 64 - Person of Lordly Caliber (USA) (Rev 1).png",
-			"Ogre Battle 64 - Person of Lordly Caliber (USA).png",
-			"Ogre Battle 64 - Person of Lordly Caliber (USA, Europe) (Rev 1) (Wii Virtual Console).png"
+			"Ogre Battle 64 - Person of Lordly Caliber (USA).png"
 		],
 		"snaps": [
 			"Ogre Battle 64 - Person of Lordly Caliber (Japan) (Rev 1).png",
@@ -2927,11 +2854,8 @@
 			"Perfect Dark (USA).png"
 		],
 		"boxarts": [
-			"Perfect Dark (Europe) (Debug Version) (2000-04-26).png",
 			"Perfect Dark (Europe) (En,Fr,De,Es,It).png",
 			"Perfect Dark (Japan).png",
-			"Perfect Dark (USA) (Debug Version) (2000-03-22).png",
-			"Perfect Dark (USA) (Rev 1).png",
 			"Perfect Dark (USA).png"
 		],
 		"snaps": [
@@ -2970,13 +2894,10 @@
 			"Pokemon Puzzle League (USA).png"
 		],
 		"boxarts": [
-			"Pokemon Puzzle League (Europe) (Wii Virtual Console).png",
 			"Pokemon Puzzle League (Europe).png",
 			"Pokemon Puzzle League (France) (Wii Virtual Console).png",
 			"Pokemon Puzzle League (France).png",
-			"Pokemon Puzzle League (Germany) (Wii Virtual Console).png",
 			"Pokemon Puzzle League (Germany).png",
-			"Pokemon Puzzle League (USA) (Wii Virtual Console).png",
 			"Pokemon Puzzle League (USA).png"
 		],
 		"snaps": [
@@ -3004,7 +2925,6 @@
 			"Pokemon Snap (France).png",
 			"Pokemon Snap (Germany).png",
 			"Pokemon Snap (Italy).png",
-			"Pokemon Snap (Japan) (Rev 1) (Wii Virtual Console).png",
 			"Pokemon Snap (Japan).png",
 			"Pokemon Snap (Spain).png",
 			"Pokemon Snap (USA).png"
@@ -3040,15 +2960,12 @@
 			"Pokemon Stadium 2 (Spain).png"
 		],
 		"boxarts": [
-			"Pokemon Stadium (Europe) (Rev 1).png",
 			"Pokemon Stadium (Europe).png",
 			"Pokemon Stadium (France).png",
 			"Pokemon Stadium (Germany).png",
 			"Pokemon Stadium (Italy).png",
 			"Pokemon Stadium (Japan).png",
 			"Pokemon Stadium (Spain).png",
-			"Pokemon Stadium (USA) (Rev 1).png",
-			"Pokemon Stadium (USA) (Rev 2).png",
 			"Pokemon Stadium (USA).png",
 			"Pokemon Stadium 2 (Europe).png",
 			"Pokemon Stadium 2 (France).png",
@@ -3287,7 +3204,6 @@
 		],
 		"boxarts": [
 			"Resident Evil 2 (Europe) (En,Fr).png",
-			"Resident Evil 2 (USA) (Rev 1).png",
 			"Resident Evil 2 (USA).png"
 		],
 		"snaps": [
@@ -3302,7 +3218,6 @@
 			"Road Rash 64 (USA).png"
 		],
 		"boxarts": [
-			"Road Rash 64 (Europe) (Beta) (1999-10-12).png",
 			"Road Rash 64 (Europe).png",
 			"Road Rash 64 (USA).png"
 		],
@@ -3345,7 +3260,6 @@
 			"Rocket - Robot on Wheels (USA).png"
 		],
 		"boxarts": [
-			"Rocket - Robot on Wheels (Europe) (Beta) (1999-09-29).png",
 			"Rocket - Robot on Wheels (Europe) (En,Fr,De).png",
 			"Rocket - Robot on Wheels (USA).png"
 		],
@@ -3418,7 +3332,6 @@
 		],
 		"boxarts": [
 			"San Francisco Rush - Extreme Racing (Europe) (En,Fr,De).png",
-			"San Francisco Rush - Extreme Racing (USA) (En,Fr,De) (Rev 1).png",
 			"San Francisco Rush - Extreme Racing (USA) (En,Fr,De).png"
 		],
 		"snaps": [
@@ -3449,7 +3362,6 @@
 		],
 		"boxarts": [
 			"Scooby-Doo! - Classic Creep Capers (Europe).png",
-			"Scooby-Doo! - Classic Creep Capers (USA) (Rev 1).png",
 			"Scooby-Doo! - Classic Creep Capers (USA).png"
 		],
 		"snaps": [
@@ -3594,7 +3506,6 @@
 			"South Park Rally (USA).png"
 		],
 		"boxarts": [
-			"South Park Rally (Europe) (Beta).png",
 			"South Park Rally (Europe).png",
 			"South Park Rally (USA).png"
 		],
@@ -3616,13 +3527,15 @@
 	},
 	"Space_Station_Silicon_Valley": {
 		"titles": [
-			"SpaceStation Silicon Valley (USA) (Rev 1).png"
+			"SpaceStation Silicon Valley (USA) (Rev 1).png",
+			"SpaceStation Silicon Valley (USA).png"
 		],
 		"boxarts": [
-			"SpaceStation Silicon Valley (USA) (Rev 1).png"
+			"SpaceStation Silicon Valley (USA).png"
 		],
 		"snaps": [
-			"SpaceStation Silicon Valley (USA) (Rev 1).png"
+			"SpaceStation Silicon Valley (USA) (Rev 1).png",
+			"SpaceStation Silicon Valley (USA).png"
 		]
 	},
 	"Spider-Man_(2000_video_game)": {
@@ -3658,9 +3571,7 @@
 			"Star Wars - Rogue Squadron (USA).png"
 		],
 		"boxarts": [
-			"Star Wars - Rogue Squadron (Europe) (En,Fr,De) (Rev 1).png",
 			"Star Wars - Rogue Squadron (Europe) (En,Fr,De).png",
-			"Star Wars - Rogue Squadron (USA) (Rev 1).png",
 			"Star Wars - Rogue Squadron (USA).png"
 		]
 	},
@@ -3674,10 +3585,6 @@
 		],
 		"boxarts": [
 			"Star Wars - Shadows of the Empire (Europe).png",
-			"Star Wars - Shadows of the Empire (USA) (Aftermarket) (Unl).png",
-			"Star Wars - Shadows of the Empire (USA) (Beta) (1996-10-15).png",
-			"Star Wars - Shadows of the Empire (USA) (Rev 1).png",
-			"Star Wars - Shadows of the Empire (USA) (Rev 2).png",
 			"Star Wars - Shadows of the Empire (USA).png"
 		],
 		"snaps": [
@@ -3711,7 +3618,6 @@
 		"boxarts": [
 			"Star Wars Episode I - Racer (Europe) (En,Fr,De).png",
 			"Star Wars Episode I - Racer (Japan).png",
-			"Star Wars Episode I - Racer (USA) (Aftermarket) (Unl).png",
 			"Star Wars Episode I - Racer (USA).png"
 		],
 		"snaps": [
@@ -3729,8 +3635,6 @@
 		],
 		"boxarts": [
 			"StarCraft 64 (Australia).png",
-			"StarCraft 64 (Germany) (Proto).png",
-			"StarCraft 64 (USA) (Beta).png",
 			"StarCraft 64 (USA).png"
 		],
 		"snaps": [
@@ -3833,15 +3737,17 @@
 	"Superman_64": {
 		"titles": [
 			"Superman (Europe) (En,Fr,De,Es,It,Nl).png",
-			"Superman (USA) (Beta) (1998-09-06).png"
+			"Superman (USA) (Beta) (1998-09-06).png",
+			"Superman - The New Superman Aventures (USA) (En,Fr,Es).png"
 		],
 		"boxarts": [
 			"Superman (Europe) (En,Fr,De,Es,It,Nl).png",
-			"Superman (USA) (Beta) (1998-09-06).png"
+			"Superman - The New Superman Aventures (USA) (En,Fr,Es).png"
 		],
 		"snaps": [
 			"Superman (Europe) (En,Fr,De,Es,It,Nl).png",
-			"Superman (USA) (Beta) (1998-09-06).png"
+			"Superman (USA) (Beta) (1998-09-06).png",
+			"Superman - The New Superman Aventures (USA) (En,Fr,Es).png"
 		]
 	},
 	"Tarzan_(video_game)": {
@@ -3947,8 +3853,6 @@
 			"Tony Hawk's Skateboarding (Europe).png"
 		],
 		"boxarts": [
-			"Tony Hawk's Pro Skater (USA) (Beta).png",
-			"Tony Hawk's Pro Skater (USA) (Rev 1).png",
 			"Tony Hawk's Pro Skater (USA).png",
 			"Tony Hawk's Skateboarding (Europe).png"
 		],
@@ -3965,8 +3869,6 @@
 		],
 		"boxarts": [
 			"Tony Hawk's Pro Skater 2 (Europe).png",
-			"Tony Hawk's Pro Skater 2 (USA) (Beta) (2001-04-20).png",
-			"Tony Hawk's Pro Skater 2 (USA) (v012) (Beta) (2001-06-04).png",
 			"Tony Hawk's Pro Skater 2 (USA).png"
 		],
 		"snaps": [
@@ -3994,7 +3896,6 @@
 		"boxarts": [
 			"Top Gear Hyper Bike (Europe).png",
 			"Top Gear Hyper Bike (Japan).png",
-			"Top Gear Hyper-Bike (USA) (Beta).png",
 			"Top Gear Hyper-Bike (USA).png"
 		],
 		"snaps": [
@@ -4046,7 +3947,6 @@
 			"Top Gear Rally 2 (USA).png"
 		],
 		"boxarts": [
-			"Top Gear Rally 2 (Europe) (Beta) (1999-08-31).png",
 			"Top Gear Rally 2 (Europe).png",
 			"Top Gear Rally 2 (Japan).png",
 			"Top Gear Rally 2 (USA).png"
@@ -4109,14 +4009,8 @@
 			"Turok - Dinosaur Hunter (USA).png"
 		],
 		"boxarts": [
-			"Turok - Dinosaur Hunter (Europe) (Rev 1).png",
-			"Turok - Dinosaur Hunter (Europe) (Rev 2).png",
 			"Turok - Dinosaur Hunter (Europe).png",
-			"Turok - Dinosaur Hunter (Germany) (Rev 1).png",
-			"Turok - Dinosaur Hunter (Germany) (Rev 2).png",
 			"Turok - Dinosaur Hunter (Germany).png",
-			"Turok - Dinosaur Hunter (USA) (Rev 1).png",
-			"Turok - Dinosaur Hunter (USA) (Rev 2).png",
 			"Turok - Dinosaur Hunter (USA).png"
 		],
 		"snaps": [
@@ -4139,9 +4033,7 @@
 			"Turok - Rage Wars (USA).png"
 		],
 		"boxarts": [
-			"Turok - Rage Wars (Europe) (En,Fr,It).png",
 			"Turok - Rage Wars (Europe).png",
-			"Turok - Rage Wars (USA) (Rev 1).png",
 			"Turok - Rage Wars (USA).png"
 		],
 		"snaps": [
@@ -4164,11 +4056,8 @@
 		],
 		"boxarts": [
 			"Turok 2 - Seeds of Evil (Europe) (Demo) (Kiosk).png",
-			"Turok 2 - Seeds of Evil (Europe) (En,Fr,Es,It).png",
 			"Turok 2 - Seeds of Evil (Europe).png",
 			"Turok 2 - Seeds of Evil (Germany).png",
-			"Turok 2 - Seeds of Evil (USA) (Demo) (Kiosk).png",
-			"Turok 2 - Seeds of Evil (USA) (Rev 1).png",
 			"Turok 2 - Seeds of Evil (USA).png",
 			"Violence Killer - Turok New Generation (Japan).png"
 		],
@@ -4191,10 +4080,7 @@
 			"Turok 3 - Shadow of Oblivion (USA).png"
 		],
 		"boxarts": [
-			"Turok 3 - Shadow of Oblivion (Europe) (Beta) (2000-07-16).png",
 			"Turok 3 - Shadow of Oblivion (Europe).png",
-			"Turok 3 - Shadow of Oblivion (USA) (Beta) (2000-06-26).png",
-			"Turok 3 - Shadow of Oblivion (USA) (Beta) (2000-07-21).png",
 			"Turok 3 - Shadow of Oblivion (USA).png"
 		],
 		"snaps": [
@@ -4327,7 +4213,6 @@
 		],
 		"boxarts": [
 			"WCW vs. nWo - World Tour (Europe).png",
-			"WCW vs. nWo - World Tour (USA) (Rev 1).png",
 			"WCW vs. nWo - World Tour (USA).png"
 		],
 		"snaps": [
@@ -4375,9 +4260,7 @@
 			"WWF No Mercy (USA).png"
 		],
 		"boxarts": [
-			"WWF No Mercy (Europe) (Rev 1).png",
 			"WWF No Mercy (Europe).png",
-			"WWF No Mercy (USA) (Rev 1).png",
 			"WWF No Mercy (USA).png"
 		],
 		"snaps": [
@@ -4426,9 +4309,7 @@
 			"Waialae Country Club - True Golf Classics (USA).png"
 		],
 		"boxarts": [
-			"Waialae Country Club - True Golf Classics (Europe) (Rev 1).png",
 			"Waialae Country Club - True Golf Classics (Europe).png",
-			"Waialae Country Club - True Golf Classics (USA) (Rev 1).png",
 			"Waialae Country Club - True Golf Classics (USA).png"
 		],
 		"snaps": [
@@ -4454,13 +4335,15 @@
 	},
 	"Wave_Race_64": {
 		"titles": [
-			"Wave Race 64 - Kawasaki Jet Ski (USA) (Rev 1).png"
+			"Wave Race 64 - Kawasaki Jet Ski (USA) (Rev 1).png",
+			"Wave Race 64 - Kawasaki Jet Ski (USA).png"
 		],
 		"boxarts": [
-			"Wave Race 64 - Kawasaki Jet Ski (USA) (Rev 1).png"
+			"Wave Race 64 - Kawasaki Jet Ski (USA).png"
 		],
 		"snaps": [
-			"Wave Race 64 - Kawasaki Jet Ski (USA) (Rev 1).png"
+			"Wave Race 64 - Kawasaki Jet Ski (USA) (Rev 1).png",
+			"Wave Race 64 - Kawasaki Jet Ski (USA).png"
 		]
 	},
 	"Wayne_Gretzky's_3D_Hockey_'98": {
@@ -4487,7 +4370,6 @@
 		"boxarts": [
 			"Wayne Gretzky's 3D Hockey (Europe) (En,Fr,De,Es).png",
 			"Wayne Gretzky's 3D Hockey (Japan).png",
-			"Wayne Gretzky's 3D Hockey (USA) (Rev 1).png",
 			"Wayne Gretzky's 3D Hockey (USA).png"
 		],
 		"snaps": [
@@ -4531,7 +4413,6 @@
 			"Wipeout 64 (USA).png"
 		],
 		"boxarts": [
-			"Wipeout 64 (Europe) (Beta).png",
 			"Wipeout 64 (Europe).png",
 			"Wipeout 64 (USA).png"
 		],

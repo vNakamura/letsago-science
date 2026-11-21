@@ -20,7 +20,10 @@ if (truncated) {
 	console.warn('Warning: GitHub tree response was truncated, some files may be missing.');
 }
 
-const blobs = tree.filter((entry) => entry.type === 'blob');
+// Skip git symlinks (mode 120000): libretro uses them to dedupe regional/revision
+// variants, and raw.githubusercontent.com serves them as text (the target's filename)
+// instead of the image. The target is always a real file listed on its own.
+const blobs = tree.filter((entry) => entry.type === 'blob' && entry.mode !== '120000');
 
 const screenshots = {};
 for (const [type, dir] of Object.entries(SCREENSHOT_DIRS)) {
