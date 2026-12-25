@@ -247,7 +247,6 @@
 		"snaps": [
 			"Banjo-Kazooie (Europe) (En,Fr,De).png",
 			"Banjo-Kazooie (USA) (Rev 1).png",
-			"Banjo-Kazooie (USA) (Rev A).png",
 			"Banjo-Kazooie (USA).png"
 		]
 	},
@@ -298,9 +297,11 @@
 			"BattleTanx (USA).png"
 		],
 		"boxarts": [
+			"BattleTanx (USA) (Limited Run Games).png",
 			"BattleTanx (USA).png"
 		],
 		"snaps": [
+			"BattleTanx (USA) (Limited Run Games).png",
 			"BattleTanx (USA).png"
 		]
 	},
@@ -311,10 +312,12 @@
 		],
 		"boxarts": [
 			"BattleTanx - Global Assault (Europe) (En,Fr,De).png",
+			"BattleTanx - Global Assault (USA) (Limited Run Games).png",
 			"BattleTanx - Global Assault (USA).png"
 		],
 		"snaps": [
 			"BattleTanx - Global Assault (Europe) (En,Fr,De).png",
+			"BattleTanx - Global Assault (USA) (Limited Run Games).png",
 			"BattleTanx - Global Assault (USA).png"
 		]
 	},
@@ -528,15 +531,15 @@
 	},
 	"California_Speed_(video_game)": {
 		"titles": [
-			"California Speed (Europe) (Proto).png",
+			"California Speed (Europe) (En,Fr,De,Es,It) (Proto).png",
 			"California Speed (USA).png"
 		],
 		"boxarts": [
-			"California Speed (Europe) (Proto).png",
+			"California Speed (Europe) (En,Fr,De,Es,It) (Proto).png",
 			"California Speed (USA).png"
 		],
 		"snaps": [
-			"California Speed (Europe) (Proto).png",
+			"California Speed (Europe) (En,Fr,De,Es,It) (Proto).png",
 			"California Speed (USA).png"
 		]
 	},
@@ -572,7 +575,6 @@
 			"Castlevania (Europe) (En,Fr,De).png",
 			"Castlevania (USA) (Rev 1).png",
 			"Castlevania (USA) (Rev 2).png",
-			"Castlevania (USA) (Rev B).png",
 			"Castlevania (USA).png"
 		]
 	},
@@ -866,7 +868,6 @@
 			"Diddy Kong Racing (Europe) (En,Fr,De).png",
 			"Diddy Kong Racing (Japan).png",
 			"Diddy Kong Racing (USA) (En,Fr) (Rev 1).png",
-			"Diddy Kong Racing (USA) (En,Fr) (Rev A).png",
 			"Diddy Kong Racing (USA) (En,Fr).png"
 		]
 	},
@@ -1340,10 +1341,12 @@
 		],
 		"boxarts": [
 			"Glover (Europe) (En,Fr,De).png",
+			"Glover (USA) (En,Fr,De) (Limited Run Games).png",
 			"Glover (USA).png"
 		],
 		"snaps": [
 			"Glover (Europe) (En,Fr,De).png",
+			"Glover (USA) (En,Fr,De) (Limited Run Games).png",
 			"Glover (USA) (Proto) (1998-09-04).png",
 			"Glover (USA).png"
 		]
@@ -1386,7 +1389,6 @@
 			"GoldenEye 007 (USA).png"
 		],
 		"snaps": [
-			"007 - GoldenEye (USA).png",
 			"GoldenEye 007 (Europe).png",
 			"GoldenEye 007 (Japan).png",
 			"GoldenEye 007 (USA).png"
@@ -1810,7 +1812,6 @@
 		"snaps": [
 			"Legend of Zelda, The - Majora's Mask (Europe) (En,Fr,De,Es) (Rev 1) (Debug).png",
 			"Legend of Zelda, The - Majora's Mask (Europe) (En,Fr,De,Es) (Rev 1).png",
-			"Legend of Zelda, The - Majora's Mask (Europe) (En,Fr,De,Es) (Rev A).png",
 			"Legend of Zelda, The - Majora's Mask (Europe) (En,Fr,De,Es).png",
 			"Legend of Zelda, The - Majora's Mask (Europe) (GameCube).png",
 			"Legend of Zelda, The - Majora's Mask (USA) (Demo) (Kiosk).png",
@@ -1834,14 +1835,11 @@
 		],
 		"snaps": [
 			"Legend of Zelda, The - Ocarina of Time (Europe) (En,Fr,De) (Rev 1).png",
-			"Legend of Zelda, The - Ocarina of Time (Europe) (En,Fr,De) (Rev A).png",
 			"Legend of Zelda, The - Ocarina of Time (Europe) (En,Fr,De).png",
 			"Legend of Zelda, The - Ocarina of Time (Europe) (GameCube).png",
 			"Legend of Zelda, The - Ocarina of Time (USA) (GameCube).png",
 			"Legend of Zelda, The - Ocarina of Time (USA) (Rev 1).png",
 			"Legend of Zelda, The - Ocarina of Time (USA) (Rev 2).png",
-			"Legend of Zelda, The - Ocarina of Time (USA) (Rev A).png",
-			"Legend of Zelda, The - Ocarina of Time (USA) (Rev B).png",
 			"Legend of Zelda, The - Ocarina of Time (USA).png"
 		]
 	},
@@ -1996,16 +1994,16 @@
 	},
 	"Major_League_Baseball_Featuring_Ken_Griffey_Jr.": {
 		"titles": [
-			"Major League Baseball featuring Ken Griffey Jr. (Australia).png",
-			"Major League Baseball featuring Ken Griffey Jr. (USA).png"
+			"Major League Baseball Featuring Ken Griffey Jr. (Australia).png",
+			"Major League Baseball Featuring Ken Griffey Jr. (USA).png"
 		],
 		"boxarts": [
 			"Major League Baseball Featuring Ken Griffey Jr. (Australia).png",
 			"Major League Baseball Featuring Ken Griffey Jr. (USA).png"
 		],
 		"snaps": [
-			"Major League Baseball featuring Ken Griffey Jr. (Australia).png",
-			"Major League Baseball featuring Ken Griffey Jr. (USA).png"
+			"Major League Baseball Featuring Ken Griffey Jr. (Australia).png",
+			"Major League Baseball Featuring Ken Griffey Jr. (USA).png"
 		]
 	},
 	"Mario_Golf_(video_game)": {
@@ -3121,15 +3119,15 @@
 	"Rat_Attack!": {
 		"titles": [
 			"Rat Attack (Europe) (En,Fr,De,Es,It,Nl).png",
-			"Rat Attack! (USA) (En,Fr,De,Es,It,Nl).png"
+			"Rat Attack! (USA).png"
 		],
 		"boxarts": [
 			"Rat Attack (Europe) (En,Fr,De,Es,It,Nl).png",
-			"Rat Attack! (USA) (En,Fr,De,Es,It,Nl).png"
+			"Rat Attack! (USA).png"
 		],
 		"snaps": [
 			"Rat Attack (Europe) (En,Fr,De,Es,It,Nl).png",
-			"Rat Attack! (USA) (En,Fr,De,Es,It,Nl).png"
+			"Rat Attack! (USA).png"
 		]
 	},
 	"Rayman_2:_The_Great_Escape": {
@@ -3527,14 +3525,12 @@
 	},
 	"Space_Station_Silicon_Valley": {
 		"titles": [
-			"SpaceStation Silicon Valley (USA) (Rev 1).png",
 			"SpaceStation Silicon Valley (USA).png"
 		],
 		"boxarts": [
 			"SpaceStation Silicon Valley (USA).png"
 		],
 		"snaps": [
-			"SpaceStation Silicon Valley (USA) (Rev 1).png",
 			"SpaceStation Silicon Valley (USA).png"
 		]
 	},
@@ -3551,15 +3547,15 @@
 	},
 	"Star_Soldier:_Vanishing_Earth": {
 		"titles": [
-			"Star Soldier - Vanishing Earth (Japan).png",
+			"Star Soldier - Vanishing Earth (Japan) (En).png",
 			"Star Soldier - Vanishing Earth (USA).png"
 		],
 		"boxarts": [
-			"Star Soldier - Vanishing Earth (Japan).png",
+			"Star Soldier - Vanishing Earth (Japan) (En).png",
 			"Star Soldier - Vanishing Earth (USA).png"
 		],
 		"snaps": [
-			"Star Soldier - Vanishing Earth (Japan).png",
+			"Star Soldier - Vanishing Earth (Japan) (En).png",
 			"Star Soldier - Vanishing Earth (USA).png"
 		]
 	},
@@ -3573,6 +3569,9 @@
 		"boxarts": [
 			"Star Wars - Rogue Squadron (Europe) (En,Fr,De).png",
 			"Star Wars - Rogue Squadron (USA).png"
+		],
+		"snaps": [
+			"Star Wars - Rogue Squadron (USA).png"
 		]
 	},
 	"Star_Wars:_Shadows_of_the_Empire_(video_game)": {
@@ -3581,6 +3580,7 @@
 			"Star Wars - Shadows of the Empire (USA) (Beta) (1996-10-15).png",
 			"Star Wars - Shadows of the Empire (USA) (Rev 1).png",
 			"Star Wars - Shadows of the Empire (USA) (Rev 2).png",
+			"Star Wars - Shadows of the Empire (USA) (Rev 3) (Limited Run Games).png",
 			"Star Wars - Shadows of the Empire (USA).png"
 		],
 		"boxarts": [
@@ -3592,6 +3592,7 @@
 			"Star Wars - Shadows of the Empire (USA) (Beta) (1996-10-15).png",
 			"Star Wars - Shadows of the Empire (USA) (Rev 1).png",
 			"Star Wars - Shadows of the Empire (USA) (Rev 2).png",
+			"Star Wars - Shadows of the Empire (USA) (Rev 3) (Limited Run Games).png",
 			"Star Wars - Shadows of the Empire (USA).png"
 		]
 	},
@@ -4456,10 +4457,12 @@
 		],
 		"boxarts": [
 			"Worms Armageddon (Europe) (En,Fr,De,Es,It,Nl).png",
+			"Worms Armageddon (USA) (En,Fr,Es) (Limited Run Games).png",
 			"Worms Armageddon (USA) (En,Fr,Es).png"
 		],
 		"snaps": [
 			"Worms Armageddon (Europe) (En,Fr,De,Es,It,Nl).png",
+			"Worms Armageddon (USA) (En,Fr,Es) (Limited Run Games).png",
 			"Worms Armageddon (USA) (En,Fr,Es).png"
 		]
 	},
