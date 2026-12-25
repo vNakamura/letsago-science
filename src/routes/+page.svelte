@@ -2,7 +2,7 @@
 	import TableColumnHeader from '$lib/components/TableColumnHeader.svelte';
 	import GameRow from '$lib/components/GameRow.svelte';
 	import ImageZoomModal from '$lib/components/ImageZoomModal.svelte';
-	import type { GameWikiData, RankedSortKey } from '$lib/types';
+	import type { EpisodePart, GameWikiData, RankedSortKey } from '$lib/types';
 	import { resolve } from '$app/paths';
 
 	type Row = {
@@ -11,6 +11,7 @@
 		ep: number;
 		ytid: string;
 		seconds: number;
+		parts: EpisodePart[];
 	};
 
 	let { data } = $props();

@@ -30,5 +30,7 @@ export type GameWikiData = {
 	achievementCount: number | null;
 };
 
+export type EpisodePart = { ep: number; ytid: string; seconds: number };
+
 export type RankedSortKey = 'rank' | 'game' | 'ep' | 'seconds' | 'publisher' | 'releaseDateNA';
 export type RemainingSortKey = 'game' | 'publisher' | 'releaseDateNA';

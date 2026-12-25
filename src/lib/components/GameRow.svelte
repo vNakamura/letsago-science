@@ -1,5 +1,5 @@
 <script lang="ts">
-	import type { GameWikiData } from '$lib/types';
+	import type { EpisodePart, GameWikiData } from '$lib/types';
 	import GameCell from './GameCell.svelte';
 	import PublisherCell from './PublisherCell.svelte';
 	import ReleaseDateCell from './ReleaseDateCell.svelte';
@@ -7,16 +7,12 @@
 	let {
 		rank,
 		game,
-		ep,
-		ytid,
-		seconds,
+		parts,
 		onZoom
 	}: {
 		rank: number;
 		game: GameWikiData;
-		ep: number;
-		ytid: string;
-		seconds: number;
+		parts: EpisodePart[];
 		onZoom?: (game: GameWikiData) => void;
 	} = $props();
 
@@ -47,27 +43,37 @@
 		<ReleaseDateCell {game} />
 	</td>
 	<td>
-		<div class="flex flex-col items-end gap-1">
-			<div class="flex items-center justify-end gap-2">
-				<a href={`https://youtu.be/${ytid}`} class="flex items-center gap-2 md:text-lg">
-					<span aria-hidden="true">{ep.toString().padStart(2, '0')}</span>
-					<img
-						src={`https://wsrv.nl/?url=i.ytimg.com/vi/${ytid}/default.jpg`}
-						alt={`Episode ${ep}`}
-						loading="lazy"
-						class="aspect-video h-5 rounded-sm object-cover object-center md:h-10"
-					/>
-				</a>
-			</div>
-			<span class="flex items-center gap-1 text-xs text-foreground/60 md:hidden">
-				<span class="icon-[ion--stopwatch]"></span>
-				<a href={`https://youtu.be/${ytid}?t=${seconds}`}>
-					{formatTimestamp(seconds)}
-				</a>
-			</span>
+		<div class="flex flex-col items-end gap-2">
+			{#each parts as { ep, ytid, seconds } (ep)}
+				<div class="flex flex-col items-end gap-1">
+					<div class="flex items-center justify-end gap-2">
+						<a href={`https://youtu.be/${ytid}`} class="flex items-center gap-2 md:text-lg">
+							<span aria-hidden="true">{ep.toString().padStart(2, '0')}</span>
+							<img
+								src={`https://wsrv.nl/?url=i.ytimg.com/vi/${ytid}/default.jpg`}
+								alt={`Episode ${ep}`}
+								loading="lazy"
+								class="aspect-video h-5 rounded-sm object-cover object-center md:h-10"
+							/>
+						</a>
+					</div>
+					<span class="flex items-center gap-1 text-xs text-foreground/60 md:hidden">
+						<span class="icon-[ion--stopwatch]"></span>
+						<a href={`https://youtu.be/${ytid}?t=${seconds}`}>
+							{formatTimestamp(seconds)}
+						</a>
+					</span>
+				</div>
+			{/each}
 		</div>
 	</td>
 	<td class="text-right max-md:hidden">
-		<a href={`https://youtu.be/${ytid}?t=${seconds}`}>{formatTimestamp(seconds)}</a>
+		<div class="flex flex-col items-end gap-2">
+			{#each parts as { ep, ytid, seconds } (ep)}
+				<a href={`https://youtu.be/${ytid}?t=${seconds}`} class="flex h-10 items-center"
+					>{formatTimestamp(seconds)}</a
+				>
+			{/each}
+		</div>
 	</td>
 </tr>
